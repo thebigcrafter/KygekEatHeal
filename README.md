@@ -1,22 +1,22 @@
-<h1 align="center">KygekEatHeal</h1>
+# KygekEatHeal
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekEatHeal/releases"><img src="https://img.shields.io/github/downloads/thebigcrafter/KygekEatHeal/total?style=for-the-badge" alt="GitHub downloads" /></a>
-<a href="https://github.com/thebigcrafter/KygekEatHeal/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekEatHeal?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekEatHeal/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekEatHeal/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekEatHeal)](https://github.com/thebigcrafter/KygekEatHeal/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekEatHeal/total)](https://github.com/thebigcrafter/KygekEatHeal/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekEatHeal)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
+
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
+- [BedrockEconomy](https://github.com/cooldogedev/BedrockEconomy) is optional and is required only for paid actions
 
 # 📖 About
 
 A PocketMine-MP API 5 plugin that can heal and feed yourself or other players. [BedrockEconomy](https://github.com/cooldogedev/BedrockEconomy) is supported for paid heals and feeds.
 
 **⚠️ NOTE:** EconomyAPI has been deprecated and perceived as obsolete because of performance reasons. BedrockEconomy is currently the preferred replacement of EconomyAPI. Therefore, starting from version 2.0.0, KygekEatHeal has started using BedrockEconomy, while also dropping EconomyAPI support. If you are interested to migrate to BedrockEconomy, you can use [its database converter](https://github.com/cooldogedev/EconAPIToBE) plugin to get started.
-
-# ✅ Requirements
-
-- PocketMine-MP API 5.0.0 or a compatible API 5 release
-- PHP 8.1 or newer
-- [BedrockEconomy](https://github.com/cooldogedev/BedrockEconomy) is optional and is required only for paid actions
 
 # 🧩 Features
 
